@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Web development and DSA**
 
-- 📫 How to reach me **harshvermaofficial@gmail.com**
+- 📫 How to reach me **harshvermaofficial99@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
